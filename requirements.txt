@@ -1,0 +1,7 @@
+yt-dlp
+faster-whisper
+argostranslate
+TTS
+pydub
+soundfile
+numpy
